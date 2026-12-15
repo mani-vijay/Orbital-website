@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import Starfield from './components/Starfield'
 import Reveal from './components/Reveal'
 import Counter from './components/Counter'
+import ChatBot from './components/ChatBot'
 import { planets, missions, stats } from './data'
 
 export default function App() {
@@ -118,6 +119,7 @@ export default function App() {
       </section>
 
       <footer>© 2026 ORBITAL · Built with React</footer>
+      <ChatBot />
     </>
   )
 }
